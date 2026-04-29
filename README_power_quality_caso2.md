@@ -46,11 +46,11 @@ Se llevó a cabo:
 
 ### Imágenes de la primera sesión
 
-![Medida base de tensión](images/primera_sesion_scope.png)
+![Medida base de tensión](images/primera_sesion_scope.jpg)
 
-![Montaje con bombillas](images/primera_sesion_montaje.png)
+![Montaje con bombillas](images/primera_sesion_montaje.jpg)
 
-![Primer intento de análisis espectral](images/primera_sesion_spectrum.png)
+![Primer intento de análisis espectral](images/primera_sesion_spectrum.jpg)
 
 ---
 
@@ -77,9 +77,9 @@ En este montaje la corriente deja de seguir una forma sinusoidal, ya que la cond
 
 El rectificador de media onda constituye una firma muy representativa de no linealidad, precisamente por su marcada asimetría y por la forma característica de su corriente.
 
-![Rectificador de media onda - forma de onda](images/media_onda_scope.png)
+![Rectificador de media onda - forma de onda](images/media_onda_scope.jpg)
 
-![Rectificador de media onda - montaje](images/media_onda_montaje.png)
+![Rectificador de media onda - montaje](images/media_onda_montaje.jpg)
 
 ---
 
@@ -96,9 +96,9 @@ El rectificador en puente completo aprovecha ambos semiciclos de la señal, por 
 
 El paso a puente completo no elimina la distorsión, sino que modifica la forma en la que esta aparece, manteniéndose el carácter no lineal de la carga.
 
-![Rectificador en puente completo - forma de onda](images/puente_completo_scope.png)
+![Rectificador en puente completo - forma de onda](images/puente_completo_scope.jpg)
 
-![Rectificador en puente completo - montaje](images/puente_completo_montaje.png)
+![Rectificador en puente completo - montaje](images/puente_completo_montaje.jpg)
 
 ---
 
@@ -119,9 +119,9 @@ Esto se debe a que la fuente conmutada no absorbe corriente de forma senoidal ni
 
 Es decir, no es la carga que más corriente consume en nuestra prueba, pero sí la que más deforma su corriente con respecto a la fundamental.
 
-![Fuente conmutada - forma de onda](images/fuente_conmutada_scope.png)
+![Fuente conmutada - forma de onda](images/fuente_conmutada_scope.jpg)
 
-![Fuente conmutada - montaje](images/fuente_conmutada_montaje.png)
+![Fuente conmutada - montaje](images/fuente_conmutada_montaje.jpg)
 
 ---
 
@@ -135,9 +135,9 @@ En la pantalla de armónicos destaca especialmente el **tercer armónico**, con 
 
 Desde el punto de vista técnico, esto nos indica que la **corriente está mucho más distorsionada que la tensión**, algo totalmente coherente cuando se trabaja con **cargas no lineales**.
 
-![MyeBox - ondas](images/myebox_ondas.png)
+![MyeBox - ondas](images/myebox_ondas.jpg)
 
-![MyeBox - armónicos](images/myebox_armonicos.png)
+![MyeBox - armónicos](images/myebox_armonicos.jpg)
 
 ---
 
@@ -166,7 +166,7 @@ Como propuestas de mejora para el caso estudiado:
 ## Estructura recomendada del repositorio
 
 ```text
-power-quality-caso2/
+CASO_2_Taller_Mecanico_Con_Variador/
 │
 ├── README.md
 ├── .gitignore
@@ -176,25 +176,22 @@ power-quality-caso2/
 │   └── Presentacion_Power_Quality_C2.pptx
 │
 ├── images/
-│   ├── primera_sesion_scope.png
-│   ├── primera_sesion_montaje.png
-│   ├── primera_sesion_spectrum.png
-│   ├── media_onda_scope.png
-│   ├── media_onda_montaje.png
-│   ├── puente_completo_scope.png
-│   ├── puente_completo_montaje.png
-│   ├── fuente_conmutada_scope.png
-│   ├── fuente_conmutada_montaje.png
-│   ├── myebox_ondas.png
-│   └── myebox_armonicos.png
+│   ├── primera_sesion_scope.jpg
+│   ├── primera_sesion_montaje.jpg
+│   ├── primera_sesion_spectrum.jpg
+│   ├── media_onda_scope.jpg
+│   ├── media_onda_montaje.jpg
+│   ├── puente_completo_scope.jpg
+│   ├── puente_completo_montaje.jpg
+│   ├── fuente_conmutada_scope.jpg
+│   ├── fuente_conmutada_montaje.jpg
+│   ├── myebox_ondas.jpg
+│   ├── myebox_armonicos.jpg
+│   ├── myebox_equipo.jpg
+│   └── myebox_fasores.jpg
 │
 ├── data/
 │   └── csv_picoscope/
 │
 └── src/
     └── matlab_o_python/
-```
-
-## Autores
-
-Trabajo realizado por el grupo del **Caso 2 - Taller mecánico con variador**.
