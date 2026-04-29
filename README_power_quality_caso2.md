@@ -1,6 +1,6 @@
 # Power Quality - Caso 2: Taller mecánico con variador
 
-Proyecto de laboratorio sobre **calidad del suministro eléctrico** enfocado en el análisis de **cargas no lineales**, armónicos y distorsión de corriente en un caso de tipo industrial.
+Proyecto de laboratorio sobre **calidad del suministro eléctrico**, centrado en el análisis de **cargas no lineales**, armónicos y distorsión de corriente en un entorno de tipo industrial.
 
 ## Caso estudiado
 
@@ -23,13 +23,11 @@ Analizar experimentalmente cómo distintas cargas del banco modifican la forma d
 - **Sonda diferencial**
 - **Pinza de corriente**
 - **Bombillas / cargas del banco**
-- **MATLAB** para apoyo en el análisis
-
-## Trabajo realizado
+- **MATLAB** como apoyo al análisis
 
 ## Primera sesión
 
-En la primera sesión se realizó una medida base de la instalación y se trabajó con cargas de tipo más lineal.
+En la primera sesión se realizó una medida base de la instalación y se trabajó con cargas de carácter más lineal.
 
 Se llevó a cabo:
 
@@ -46,11 +44,11 @@ Se llevó a cabo:
 
 ### Imágenes de la primera sesión
 
-![Medida base de tensión](images/primera_sesion_scope.jpg)
+![Medida base de tensión](images/PHOTO-2026-04-29-11-09-26%20%2812%29.jpg)
 
-![Montaje con bombillas](images/primera_sesion_montaje.jpg)
+![Montaje con bombillas](images/PHOTO-2026-04-29-11-09-26%20%286%29.jpg)
 
-![Primer intento de análisis espectral](images/primera_sesion_spectrum.jpg)
+![Primer intento de análisis espectral](images/PHOTO-2026-04-29-11-09-26%20%283%29.jpg)
 
 ---
 
@@ -77,9 +75,9 @@ En este montaje la corriente deja de seguir una forma sinusoidal, ya que la cond
 
 El rectificador de media onda constituye una firma muy representativa de no linealidad, precisamente por su marcada asimetría y por la forma característica de su corriente.
 
-![Rectificador de media onda - forma de onda](images/media_onda_scope.jpg)
+![Rectificador de media onda - forma de onda](images/PHOTO-2026-04-29-11-09-26.jpg)
 
-![Rectificador de media onda - montaje](images/media_onda_montaje.jpg)
+![Rectificador de media onda - montaje](images/PHOTO-2026-04-29-11-09-26%20%287%29.jpg)
 
 ---
 
@@ -96,9 +94,7 @@ El rectificador en puente completo aprovecha ambos semiciclos de la señal, por 
 
 El paso a puente completo no elimina la distorsión, sino que modifica la forma en la que esta aparece, manteniéndose el carácter no lineal de la carga.
 
-![Rectificador en puente completo - forma de onda](images/puente_completo_scope.jpg)
-
-![Rectificador en puente completo - montaje](images/puente_completo_montaje.jpg)
+![Rectificador en puente completo - forma de onda](images/PHOTO-2026-04-29-11-09-26%20%2811%29.jpg)
 
 ---
 
@@ -119,9 +115,7 @@ Esto se debe a que la fuente conmutada no absorbe corriente de forma senoidal ni
 
 Es decir, no es la carga que más corriente consume en nuestra prueba, pero sí la que más deforma su corriente con respecto a la fundamental.
 
-![Fuente conmutada - forma de onda](images/fuente_conmutada_scope.jpg)
-
-![Fuente conmutada - montaje](images/fuente_conmutada_montaje.jpg)
+![Fuente conmutada - forma de onda](images/PHOTO-2026-04-29-11-09-26%20%281%29.jpg)
 
 ---
 
@@ -135,9 +129,13 @@ En la pantalla de armónicos destaca especialmente el **tercer armónico**, con 
 
 Desde el punto de vista técnico, esto nos indica que la **corriente está mucho más distorsionada que la tensión**, algo totalmente coherente cuando se trabaja con **cargas no lineales**.
 
-![MyeBox - ondas](images/myebox_ondas.jpg)
+![MyeBox - equipo](images/PHOTO-2026-04-29-11-09-26%20%289%29.jpg)
 
-![MyeBox - armónicos](images/myebox_armonicos.jpg)
+![MyeBox - ondas](images/PHOTO-2026-04-29-11-09-26%20%288%29.jpg)
+
+![MyeBox - armónicos](images/PHOTO-2026-04-29-11-09-26%20%2810%29.jpg)
+
+![MyeBox - fasores](images/PHOTO-2026-04-29-11-09-26%20%284%29.jpg)
 
 ---
 
@@ -176,19 +174,17 @@ CASO_2_Taller_Mecanico_Con_Variador/
 │   └── Presentacion_Power_Quality_C2.pptx
 │
 ├── images/
-│   ├── primera_sesion_scope.jpg
-│   ├── primera_sesion_montaje.jpg
-│   ├── primera_sesion_spectrum.jpg
-│   ├── media_onda_scope.jpg
-│   ├── media_onda_montaje.jpg
-│   ├── puente_completo_scope.jpg
-│   ├── puente_completo_montaje.jpg
-│   ├── fuente_conmutada_scope.jpg
-│   ├── fuente_conmutada_montaje.jpg
-│   ├── myebox_ondas.jpg
-│   ├── myebox_armonicos.jpg
-│   ├── myebox_equipo.jpg
-│   └── myebox_fasores.jpg
+│   ├── PHOTO-2026-04-29-11-09-26 (12).jpg
+│   ├── PHOTO-2026-04-29-11-09-26 (11).jpg
+│   ├── PHOTO-2026-04-29-11-09-26 (10).jpg
+│   ├── PHOTO-2026-04-29-11-09-26 (9).jpg
+│   ├── PHOTO-2026-04-29-11-09-26 (8).jpg
+│   ├── PHOTO-2026-04-29-11-09-26 (7).jpg
+│   ├── PHOTO-2026-04-29-11-09-26 (6).jpg
+│   ├── PHOTO-2026-04-29-11-09-26 (4).jpg
+│   ├── PHOTO-2026-04-29-11-09-26 (3).jpg
+│   ├── PHOTO-2026-04-29-11-09-26 (1).jpg
+│   └── PHOTO-2026-04-29-11-09-26.jpg
 │
 ├── data/
 │   └── csv_picoscope/
