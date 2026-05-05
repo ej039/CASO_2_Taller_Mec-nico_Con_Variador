@@ -44,7 +44,7 @@ Se llevó a cabo:
 
 ### Imágenes de la primera sesión
 
-![Medida base de tensión](images/PHOTO-2026-04-29-11-09-26%20%2812%29.jpg)
+![Medida base de tensión](images/PHOTO-2026-04-29-11-09-26%20%2812%29.jpg)](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/tree/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images)
 
 ![Montaje con bombillas](images/PHOTO-2026-04-29-11-09-26%20%286%29.jpg)
 
