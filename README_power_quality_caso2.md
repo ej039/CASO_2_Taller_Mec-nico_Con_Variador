@@ -44,11 +44,11 @@ Se llevó a cabo:
 
 ### Imágenes de la primera sesión
 
-![Medida base de tensión](images/PHOTO-2026-04-29-11-09-26%20%2812%29.jpg)](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/tree/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images)
+![Medida base de tensión](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26%20(12).jpg)
 
-![Montaje con bombillas](images/PHOTO-2026-04-29-11-09-26%20%286%29.jpg)
+![Montaje con bombillas](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26%20(2).jpg)
 
-![Primer intento de análisis espectral](images/PHOTO-2026-04-29-11-09-26%20%283%29.jpg)
+![Primer intento de análisis espectral](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26%20(3).jpg)
 
 ---
 
@@ -75,9 +75,9 @@ En este montaje la corriente deja de seguir una forma sinusoidal, ya que la cond
 
 El rectificador de media onda constituye una firma muy representativa de no linealidad, precisamente por su marcada asimetría y por la forma característica de su corriente.
 
-![Rectificador de media onda - forma de onda](images/PHOTO-2026-04-29-11-09-26.jpg)
+![Rectificador de media onda - forma de onda](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26.jpg)
 
-![Rectificador de media onda - montaje](images/PHOTO-2026-04-29-11-09-26%20%287%29.jpg)
+![Rectificador de media onda - montaje](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26%20(7).jpg)
 
 ---
 
@@ -94,8 +94,7 @@ El rectificador en puente completo aprovecha ambos semiciclos de la señal, por 
 
 El paso a puente completo no elimina la distorsión, sino que modifica la forma en la que esta aparece, manteniéndose el carácter no lineal de la carga.
 
-![Rectificador en puente completo - forma de onda](images/PHOTO-2026-04-29-11-09-26%20%2811%29.jpg)
-
+![Rectificador en puente completo - forma de onda](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26%20(11).jpg)
 ---
 
 ### 3. Fuente conmutada (SMPS)
@@ -115,7 +114,7 @@ Esto se debe a que la fuente conmutada no absorbe corriente de forma senoidal ni
 
 Es decir, no es la carga que más corriente consume en nuestra prueba, pero sí la que más deforma su corriente con respecto a la fundamental.
 
-![Fuente conmutada - forma de onda](images/PHOTO-2026-04-29-11-09-26%20%281%29.jpg)
+![Fuente conmutada - forma de onda](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26%20(1).jpg)
 
 ---
 
@@ -129,13 +128,13 @@ En la pantalla de armónicos destaca especialmente el **tercer armónico**, con 
 
 Desde el punto de vista técnico, esto nos indica que la **corriente está mucho más distorsionada que la tensión**, algo totalmente coherente cuando se trabaja con **cargas no lineales**.
 
-![MyeBox - equipo](images/PHOTO-2026-04-29-11-09-26%20%289%29.jpg)
+![MyeBox - equipo](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26%20(9).jpg)
 
-![MyeBox - ondas](images/PHOTO-2026-04-29-11-09-26%20%288%29.jpg)
+![MyeBox - ondas](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26%20(8).jpg)
 
-![MyeBox - armónicos](images/PHOTO-2026-04-29-11-09-26%20%2810%29.jpg)
+![MyeBox - armónicos](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26%20(10).jpg)
 
-![MyeBox - fasores](images/PHOTO-2026-04-29-11-09-26%20%284%29.jpg)
+![MyeBox - fasores](https://github.com/ej039/CASO_2_Taller_Mec-nico_Con_Variador/blob/cd11f82fd03b742dfe00141e8d705cb5ab84f69a/images/images/images/PHOTO-2026-04-29-11-09-26%20(4).jpg)
 
 ---
 
